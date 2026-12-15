@@ -1,0 +1,9 @@
+{
+  "go.showWelcome": false,
+  "workshopTutor.contentGuideId": "9ca443ae-a1d7-4292-8068-000002ffce20",
+  "files.exclude": {
+    ".workshop": true,
+    ".workshop-tutor": true,
+    ".vscode": true
+  }
+}
